@@ -1,0 +1,17 @@
+body{
+    border: solid;
+    border-color:steelblue;
+}
+
+h1{
+    background-color:yellow;
+}
+
+h2{
+    background-color:aqua;
+}   
+
+ul{
+    list-style: square;
+}
+
